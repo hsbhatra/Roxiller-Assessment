@@ -66,6 +66,12 @@ export default function AppNavbar() {
                       >
                         Manage Users
                       </Nav.Link>
+                      <Nav.Link
+                        onClick={() => navigate("/admin/stores")}
+                        className="text-light"
+                      >
+                        Manage Stores
+                      </Nav.Link>
                     </>
                   )}
                   {user.role === "store_owner" && (

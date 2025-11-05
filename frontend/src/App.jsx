@@ -9,6 +9,7 @@ import AdminDashboard from "./pages/AdminDashboard";
 import OwnerDashboard from "./pages/OwnerDashboard";
 import ProtectedRoute from "./components/ProtectedRoute";
 import AdminUsers from "./pages/AdminUsers";
+import AdminStores from "./pages/AdminStores";
 
 export default function App() {
   return (
@@ -57,6 +58,14 @@ export default function App() {
           element={
             <ProtectedRoute allowedRoles={["admin"]}>
               <AdminUsers />
+            </ProtectedRoute>
+          }
+        />
+        <Route
+          path="/admin/stores"
+          element={
+            <ProtectedRoute allowedRoles={["admin"]}>
+              <AdminStores />
             </ProtectedRoute>
           }
         />
